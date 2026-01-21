@@ -1,0 +1,13 @@
+```css
+:root {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-input: #334155;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --border-color: #475569;
+  --accent-primary: #3b82f6;
+  --accent-hover: #2563eb;
+}
+```
+
